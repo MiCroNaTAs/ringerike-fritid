@@ -1,20 +1,20 @@
 {
-  "sistOppdatert": "2026-12-12T20:26:44.741Z",
+  "sistOppdatert": "2026-12-13T19:44:31.597Z",
   "antallTotalt": 455,
   "kilder": {
     "frivillighetsregisteret": {
       "antall": 455,
-      "hentet": "2026-12-12T20:26:44.741Z",
+      "hentet": "2026-12-13T19:44:31.597Z",
       "feil": null
     },
     "ringerikeKommune": {
       "antall": 0,
       "hentet": "2026-12-10T20:36:40.518Z",
-      "feil": "2026-12-12T20:26:44.741Z: fetch failed"
+      "feil": "2026-12-13T19:44:31.597Z: fetch failed"
     },
     "manuell": {
       "antall": 0,
-      "hentet": "2026-12-12T20:26:44.741Z",
+      "hentet": "2026-12-13T19:44:31.597Z",
       "feil": null
     },
     "lenkesok": {
