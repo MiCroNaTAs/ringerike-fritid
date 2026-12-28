@@ -7927,23 +7927,6 @@
     "kildeUrl": "https://virksomhet.brreg.no/nb/oppslag/enheter/918805451"
   },
   {
-    "id": "brreg-980720411",
-    "navn": "VEIEN OG HELGERUD SKOLEKORPS",
-    "beskrivelse": "Utøvende kunstnerisk virksomhet og underholdningsvirksomhet innenfor musikk",
-    "kategori": "kultur",
-    "aldersgruppe": [
-      "unge"
-    ],
-    "adresse": "Veien skole",
-    "poststed": "3517 HØNEFOSS",
-    "nettside": "https://www.facebook.com/veienoghelgerud/?locale=nb_NO",
-    "epost": null,
-    "telefon": null,
-    "organisasjonsnummer": "980720411",
-    "kilde": "frivillighetsregisteret",
-    "kildeUrl": "https://virksomhet.brreg.no/nb/oppslag/enheter/980720411"
-  },
-  {
     "id": "brreg-913181719",
     "navn": "VEIEN TILBAKE AS",
     "beskrivelse": "Bedriftsrådgivning og annen administrativ rådgivning",
